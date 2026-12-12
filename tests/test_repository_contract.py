@@ -72,9 +72,9 @@ class RepositoryContractTests(unittest.TestCase):
         expected = {
             "bsl-analyzer": (
                 "release",
-                "v0.4.7",
-                "c6a79df039efbcc4465ed05539ff136fae9c31db",
-                "bsl-analyzer-v0.4.7-build.1",
+                "v0.4.8",
+                "40f82ed6c16415f89833cc5a2b88c1295641feb0",
+                "bsl-analyzer-v0.4.8-build.1",
             ),
         }
         for name, (kind, ref, commit, release) in expected.items():
